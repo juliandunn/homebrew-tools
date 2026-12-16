@@ -17,6 +17,15 @@ cask "ringleader" do
 
   pkg "Ringleader-#{version}.pkg"
 
+  # The download URL is unversioned, so Homebrew's cache can keep a stale
+  # filename from a previous version. Normalize the staged pkg's name.
+  preflight_steps do
+    unless_path_exists "Ringleader-#{version}.pkg", base: :staged_path do
+      move "*.pkg", "Ringleader-#{version}.pkg",
+           source_base: :staged_path, target_base: :staged_path, source_glob: true
+    end
+  end
+
   uninstall launchctl: "dev.ringleader.default-docker-socket",
             quit:      "dev.ringleader.app",
             script:    {
