@@ -1,5 +1,5 @@
 cask "ringleader" do
-  version "1.4.1"
+  version "1.4.3"
   sha256 :no_check
 
   url "https://app.ringleader.dev/downloads/public/ringleader.pkg"
