@@ -1,6 +1,6 @@
 cask "icon-emu" do
-  version "2.2.0"
-  sha256 "57311dae33855a0aa64ed1bc332a3e37ed7dc2f8503023b43f28aec9fcffd2be"
+  version "2.4.0"
+  sha256 "12658ed1adc005c78d9a1babf7bb0b29ab79ecb11ee27f0aca3bdcaa04301da9"
 
   url "https://github.com/danifunker/icon-emu/releases/download/v#{version}/ICON-emu-gui-macos-universal-#{version}.dmg"
   name "ICON Emulator"
